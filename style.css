@@ -1,0 +1,37 @@
+.container{
+    width: 100%;
+    background : linear-gradient(orange 25%,yellow 40%,pink);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 600px;
+    
+}
+.divs{
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+.divs:hover{
+    transition: all;
+    background-color: goldenrod;
+    transition-timing-function: 2s;
+    border: 2px solid grey;
+}
+@media  (max-width:400px){
+    .container{
+        
+        flex-direction: column;
+        align-items: center;
+        
+    }
+}
+@media (min-width:400px) and  (max-width:700px){
+    .container{
+    justify-content: space-between;
+    }
+}
